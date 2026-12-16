@@ -1,0 +1,822 @@
+id,sumber,angkatan,semester,prodi,ipk
+M001,KIP-K,2025,2,D3 Teknik Sipil,3.25
+M002,KIP-K,2025,2,D3 Teknik Sipil,3.55
+M003,KIP-K,2025,2,D3 Teknik Sipil,3.55
+M004,KIP-K,2025,2,D3 Teknik Sipil,3.6
+M005,KIP-K,2025,2,D3 Teknik Sipil,3.6
+M006,KIP-K,2025,2,D3 Teknik Sipil,3.65
+M007,KIP-K,2025,2,D3 Teknik Sipil,3.75
+M008,KIP-K,2025,2,D3 Teknik Sipil,3.3
+M009,KIP-K,2025,2,D3 Teknik Sipil,3.3
+M010,KIP-K,2025,2,D3 Teknik Sipil,3.43
+M011,KIP-K,2025,2,D3 Teknik Sipil,3.28
+M012,KIP-K,2025,2,D3 Teknik Sipil,3.58
+M013,KIP-K,2025,2,D3 Teknik Sipil,3.65
+M014,KIP-K,2025,2,D3 Teknik Sipil,3.48
+M015,KIP-K,2025,2,D3 Teknik Sipil,3.63
+M016,KIP-K,2025,2,D3 Teknik Sipil,3.63
+M017,KIP-K,2025,2,D3 Teknik Sipil,3.68
+M018,KIP-K,2025,2,D3 Teknik Sipil,3.5
+M019,KIP-K,2025,2,D3 Teknik Sipil,3.55
+M020,KIP-K,2025,2,D3 Teknik Sipil,3.55
+M021,KIP-K,2025,2,D4 Agribisnis,3.72
+M022,KIP-K,2025,2,D4 Agribisnis,3.41
+M023,KIP-K,2025,2,D4 Agribisnis,3.59
+M024,KIP-K,2025,2,D4 Agribisnis,3.55
+M025,KIP-K,2025,2,D4 Agribisnis,3.69
+M026,KIP-K,2025,2,D4 Agribisnis,3.84
+M027,KIP-K,2025,2,D4 Agribisnis,3.84
+M028,KIP-K,2025,2,D4 Agribisnis,3.85
+M029,KIP-K,2025,2,D4 Agribisnis,3.64
+M030,KIP-K,2025,2,D4 Agribisnis,3.7
+M031,KIP-K,2025,2,D4 Agribisnis,3.78
+M032,KIP-K,2025,2,D4 Agribisnis,3.86
+M033,KIP-K,2025,2,D4 Agribisnis,3.8
+M034,KIP-K,2025,2,D4 Agribisnis,3.81
+M035,KIP-K,2025,2,D4 Agribisnis,3.84
+M036,KIP-K,2025,2,D4 Agribisnis,3.5
+M037,KIP-K,2025,2,D4 Agribisnis,3.36
+M038,KIP-K,2025,2,D4 Agribisnis,3.77
+M039,KIP-K,2025,2,D4 Agribisnis,3.73
+M040,KIP-K,2025,2,D4 Agribisnis,3.64
+M041,KIP-K,2025,2,D4 Agribisnis,3.46
+M042,KIP-K,2025,2,D4 Agribisnis,3.72
+M043,KIP-K,2025,2,D4 Agribisnis,3.86
+M044,KIP-K,2025,2,D4 Agribisnis,3.62
+M045,KIP-K,2025,2,D4 Agribisnis,3.68
+M046,KIP-K,2025,2,D4 Agribisnis,3.49
+M047,KIP-K,2025,2,D4 Agribisnis,3.81
+M048,KIP-K,2025,2,D4 Agribisnis,3.58
+M049,KIP-K,2025,2,D4 Agribisnis,3.49
+M050,KIP-K,2025,2,D4 Agribisnis,3.85
+M051,KIP-K,2025,2,D4 Agribisnis,3.7
+M052,KIP-K,2025,2,D4 Agribisnis,3.92
+M053,KIP-K,2025,2,D4 Agribisnis,3.38
+M054,KIP-K,2025,2,D4 Agribisnis,3.41
+M055,KIP-K,2025,2,D4 Agribisnis,3.69
+M056,KIP-K,2025,2,D4 Agribisnis,3.65
+M057,KIP-K,2025,2,D4 Agribisnis,3.55
+M058,KIP-K,2025,2,D4 Agribisnis,3.8
+M059,KIP-K,2025,2,D4 Agribisnis,3.7
+M060,KIP-K,2025,2,D4 Agribisnis,3.54
+M061,KIP-K,2025,2,D4 Agribisnis,3.69
+M062,KIP-K,2025,2,D4 Agribisnis,3.47
+M063,KIP-K,2025,2,D4 Agribisnis,3.64
+M064,KIP-K,2025,2,D4 Bisnis Digital,3.87
+M065,KIP-K,2025,2,D4 Bisnis Digital,3.63
+M066,KIP-K,2025,2,D4 Bisnis Digital,3.85
+M067,KIP-K,2025,2,D4 Bisnis Digital,3.67
+M068,KIP-K,2025,2,D4 Bisnis Digital,3.79
+M069,KIP-K,2025,2,D4 Bisnis Digital,3.9
+M070,KIP-K,2025,2,D4 Bisnis Digital,3.72
+M071,KIP-K,2025,2,D4 Bisnis Digital,3.71
+M072,KIP-K,2025,2,D4 Bisnis Digital,3.9
+M073,KIP-K,2025,2,D4 Bisnis Digital,3.8
+M074,KIP-K,2025,2,D4 Bisnis Digital,3.65
+M075,KIP-K,2025,2,D4 Bisnis Digital,3.8
+M076,KIP-K,2025,2,D4 Bisnis Digital,3.68
+M077,KIP-K,2025,2,D4 Bisnis Digital,3.77
+M078,KIP-K,2025,2,D4 Bisnis Digital,3.71
+M079,KIP-K,2025,2,D4 Bisnis Digital,3.57
+M080,KIP-K,2025,2,D4 Bisnis Digital,3.6
+M081,KIP-K,2025,2,D4 Bisnis Digital,3.3
+M082,KIP-K,2025,2,D4 Bisnis Digital,3.85
+M083,KIP-K,2025,2,D4 Bisnis Digital,3.73
+M084,KIP-K,2025,2,D4 Bisnis Digital,3.87
+M085,KIP-K,2025,2,D4 Bisnis Digital,3.54
+M086,KIP-K,2025,2,D4 Bisnis Digital,3.28
+M087,KIP-K,2025,2,D4 Bisnis Digital,3.84
+M088,KIP-K,2025,2,D4 Bisnis Digital,3.67
+M089,KIP-K,2025,2,D4 Bisnis Digital,3.77
+M090,KIP-K,2025,2,D4 Bisnis Digital,3.78
+M091,KIP-K,2025,2,D4 Bisnis Digital,3.68
+M092,KIP-K,2025,2,D4 Bisnis Digital,3.88
+M093,KIP-K,2025,2,D4 Destinasi Pariwisata,3.93
+M094,KIP-K,2025,2,D4 Destinasi Pariwisata,3.93
+M095,KIP-K,2025,2,D4 Destinasi Pariwisata,3.49
+M096,KIP-K,2025,2,D4 Destinasi Pariwisata,3.83
+M097,KIP-K,2025,2,D4 Destinasi Pariwisata,3.94
+M098,KIP-K,2025,2,D4 Destinasi Pariwisata,3.53
+M099,KIP-K,2025,2,D4 Destinasi Pariwisata,3.76
+M100,KIP-K,2025,2,D4 Destinasi Pariwisata,3.55
+M101,KIP-K,2025,2,D4 Destinasi Pariwisata,3.79
+M102,KIP-K,2025,2,D4 Destinasi Pariwisata,3.68
+M103,KIP-K,2025,2,D4 Destinasi Pariwisata,3.71
+M104,KIP-K,2025,2,D4 Destinasi Pariwisata,3.43
+M105,KIP-K,2025,2,D4 Destinasi Pariwisata,3.63
+M106,KIP-K,2025,2,D4 Destinasi Pariwisata,3.76
+M107,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.71
+M108,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,4.0
+M109,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.93
+M110,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.95
+M111,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.84
+M112,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.87
+M113,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.91
+M114,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.8
+M115,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.91
+M116,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.74
+M117,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.83
+M118,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.67
+M119,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.93
+M120,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.57
+M121,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.68
+M122,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.91
+M123,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,4.0
+M124,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.9
+M125,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.8
+M126,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.77
+M127,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.89
+M128,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.82
+M129,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.84
+M130,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.78
+M131,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.77
+M132,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.79
+M133,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.7
+M134,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.83
+M135,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.98
+M136,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.61
+M137,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.71
+M138,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.74
+M139,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.63
+M140,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.72
+M141,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.85
+M142,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.87
+M143,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.84
+M144,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.87
+M145,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.95
+M146,KIP-K,2025,2,D4 Manajemen Bisnis Pariwisata,3.95
+M147,KIP-K,2025,2,D4 Manajemen Konstruksi,3.83
+M148,KIP-K,2025,2,D4 Manajemen Konstruksi,3.68
+M149,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.16
+M150,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.89
+M151,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.68
+M152,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.81
+M153,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.54
+M154,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.8
+M155,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.85
+M156,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.5
+M157,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.68
+M158,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.55
+M159,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.68
+M160,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.65
+M161,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.8
+M162,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.7
+M163,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.62
+M164,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.84
+M165,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.51
+M166,KIP-K,2025,2,D4 Pengelolaan Perhotelan,3.58
+M167,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.01
+M168,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.83
+M169,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.54
+M170,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.54
+M171,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.86
+M172,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.47
+M173,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.55
+M174,KIP-K,2025,2,D4 Pengembangan Produk Agroindustri,3.82
+M175,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.18
+M176,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.39
+M177,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.34
+M178,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.42
+M179,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.45
+M180,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.16
+M181,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.29
+M182,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.58
+M183,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.08
+M184,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.39
+M185,KIP-K,2025,2,D4 Teknik Manufaktur Kapal,3.55
+M186,KIP-K,2025,2,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,4.0
+M187,KIP-K,2025,2,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.75
+M188,KIP-K,2025,2,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.88
+M189,KIP-K,2025,2,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.88
+M190,KIP-K,2025,2,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.91
+M191,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.86
+M192,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.32
+M193,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.53
+M194,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.5
+M195,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.59
+M196,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.57
+M197,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.54
+M198,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.68
+M199,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.55
+M200,KIP-K,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.39
+M201,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.3
+M202,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.55
+M203,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.01
+M204,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.74
+M205,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.18
+M206,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.66
+M207,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.68
+M208,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.64
+M209,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.85
+M210,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.73
+M211,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.55
+M212,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.54
+M213,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.83
+M214,KIP-K,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.8
+M215,KIP-K,2025,2,D4 Teknologi Produksi Ternak,3.74
+M216,KIP-K,2025,2,D4 Teknologi Produksi Ternak,3.4
+M217,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.93
+M218,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.89
+M219,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.84
+M220,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.95
+M221,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.89
+M222,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.58
+M223,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.51
+M224,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.66
+M225,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.99
+M226,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.77
+M227,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.88
+M228,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.85
+M229,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.85
+M230,KIP-K,2025,2,D4 Teknologi Rekayasa Komputer,3.85
+M231,KIP-K,2025,2,D4 Teknologi Rekayasa Konstruksi Bangunan Gedung,3.58
+M232,KIP-K,2025,2,D4 Teknologi Rekayasa Konstruksi Bangunan Gedung,3.55
+M233,KIP-K,2025,2,D4 Teknologi Rekayasa Konstruksi Bangunan Gedung,3.5
+M234,KIP-K,2025,2,D4 Teknologi Rekayasa Konstruksi Bangunan Gedung,3.3
+M235,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.9
+M236,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.88
+M237,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.33
+M238,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.63
+M239,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.7
+M240,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.83
+M241,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.93
+M242,KIP-K,2025,2,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.75
+M243,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,2.93
+M244,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.47
+M245,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.22
+M246,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.16
+M247,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.26
+M248,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.7
+M249,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.71
+M250,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.13
+M251,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.42
+M252,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.24
+M253,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.55
+M254,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.3
+M255,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.47
+M256,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.26
+M257,KIP-K,2025,2,D4 Teknologi Rekayasa Manufaktur,3.43
+M258,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.42
+M259,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.54
+M260,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.65
+M261,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,2.36
+M262,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.82
+M263,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.56
+M264,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.91
+M265,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.64
+M266,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.45
+M267,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.78
+M268,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.36
+M269,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.62
+M270,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.36
+M271,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.47
+M272,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.62
+M273,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.68
+M274,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.49
+M275,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.58
+M276,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.51
+M277,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.53
+M278,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.41
+M279,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.37
+M280,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.74
+M281,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.37
+M282,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.46
+M283,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.65
+M284,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.51
+M285,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.59
+M286,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.44
+M287,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.58
+M288,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.71
+M289,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.67
+M290,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.18
+M291,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.95
+M292,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.36
+M293,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.9
+M294,KIP-K,2025,2,D4 Teknologi Rekayasa Perangkat Lunak,3.41
+M295,KIP-K,2024,4,D3 Teknik Sipil,3.74
+M296,KIP-K,2024,4,D3 Teknik Sipil,3.89
+M297,KIP-K,2024,4,D3 Teknik Sipil,3.41
+M298,KIP-K,2024,4,D3 Teknik Sipil,3.6
+M299,KIP-K,2024,4,D3 Teknik Sipil,3.53
+M300,KIP-K,2024,4,D3 Teknik Sipil,3.65
+M301,KIP-K,2024,4,D3 Teknik Sipil,3.48
+M302,KIP-K,2024,4,D3 Teknik Sipil,3.51
+M303,KIP-K,2024,4,D3 Teknik Sipil,3.8
+M304,KIP-K,2024,4,D3 Teknik Sipil,3.58
+M305,KIP-K,2024,4,D3 Teknik Sipil,3.53
+M306,KIP-K,2024,4,D3 Teknik Sipil,3.54
+M307,KIP-K,2024,4,D3 Teknik Sipil,3.79
+M308,KIP-K,2024,4,D3 Teknik Sipil,3.45
+M309,KIP-K,2024,4,D3 Teknik Sipil,3.45
+M310,KIP-K,2024,4,D3 Teknik Sipil,4.0
+M311,KIP-K,2024,4,D3 Teknik Sipil,3.71
+M312,KIP-K,2024,4,D3 Teknik Sipil,3.71
+M313,KIP-K,2024,4,D3 Teknik Sipil,3.55
+M314,KIP-K,2024,4,D3 Teknik Sipil,3.09
+M315,KIP-K,2024,4,D3 Teknik Sipil,3.54
+M316,KIP-K,2024,4,D3 Teknik Sipil,3.58
+M317,KIP-K,2024,4,D3 Teknik Sipil,3.6
+M318,KIP-K,2024,4,D3 Teknik Sipil,3.78
+M319,KIP-K,2024,4,D3 Teknik Sipil,3.59
+M320,KIP-K,2024,4,D3 Teknik Sipil,3.76
+M321,KIP-K,2024,4,D3 Teknik Sipil,3.46
+M322,KIP-K,2024,4,D3 Teknik Sipil,3.85
+M323,KIP-K,2024,4,D3 Teknik Sipil,3.74
+M324,KIP-K,2024,4,D4 Agribisnis,3.49
+M325,KIP-K,2024,4,D4 Agribisnis,3.77
+M326,KIP-K,2024,4,D4 Agribisnis,3.65
+M327,KIP-K,2024,4,D4 Agribisnis,3.51
+M328,KIP-K,2024,4,D4 Agribisnis,3.67
+M329,KIP-K,2024,4,D4 Agribisnis,3.63
+M330,KIP-K,2024,4,D4 Agribisnis,3.77
+M331,KIP-K,2024,4,D4 Agribisnis,3.71
+M332,KIP-K,2024,4,D4 Agribisnis,3.9
+M333,KIP-K,2024,4,D4 Agribisnis,3.72
+M334,KIP-K,2024,4,D4 Agribisnis,3.66
+M335,KIP-K,2024,4,D4 Agribisnis,3.53
+M336,KIP-K,2024,4,D4 Agribisnis,3.68
+M337,KIP-K,2024,4,D4 Agribisnis,3.51
+M338,KIP-K,2024,4,D4 Agribisnis,3.77
+M339,KIP-K,2024,4,D4 Agribisnis,3.67
+M340,KIP-K,2024,4,D4 Agribisnis,3.69
+M341,KIP-K,2024,4,D4 Agribisnis,3.62
+M342,KIP-K,2024,4,D4 Agribisnis,3.53
+M343,KIP-K,2024,4,D4 Agribisnis,3.62
+M344,KIP-K,2024,4,D4 Agribisnis,3.54
+M345,KIP-K,2024,4,D4 Agribisnis,3.53
+M346,KIP-K,2024,4,D4 Agribisnis,3.88
+M347,KIP-K,2024,4,D4 Agribisnis,3.96
+M348,KIP-K,2024,4,D4 Agribisnis,3.52
+M349,KIP-K,2024,4,D4 Agribisnis,3.73
+M350,KIP-K,2024,4,D4 Agribisnis,3.79
+M351,KIP-K,2024,4,D4 Agribisnis,3.95
+M352,KIP-K,2024,4,D4 Agribisnis,3.66
+M353,KIP-K,2024,4,D4 Agribisnis,3.65
+M354,KIP-K,2024,4,D4 Agribisnis,3.9
+M355,KIP-K,2024,4,D4 Agribisnis,3.72
+M356,KIP-K,2024,4,D4 Agribisnis,3.47
+M357,KIP-K,2024,4,D4 Agribisnis,3.82
+M358,KIP-K,2024,4,D4 Agribisnis,3.81
+M359,KIP-K,2024,4,D4 Agribisnis,3.47
+M360,KIP-K,2024,4,D4 Agribisnis,3.56
+M361,KIP-K,2024,4,D4 Agribisnis,3.44
+M362,KIP-K,2024,4,D4 Agribisnis,3.36
+M363,KIP-K,2024,4,D4 Agribisnis,3.88
+M364,KIP-K,2024,4,D4 Agribisnis,3.92
+M365,KIP-K,2024,4,D4 Agribisnis,3.84
+M366,KIP-K,2024,4,D4 Agribisnis,3.6
+M367,KIP-K,2024,4,D4 Agribisnis,3.56
+M368,KIP-K,2024,4,D4 Agribisnis,3.83
+M369,KIP-K,2024,4,D4 Agribisnis,3.83
+M370,KIP-K,2024,4,D4 Agribisnis,3.56
+M371,KIP-K,2024,4,D4 Agribisnis,3.6
+M372,KIP-K,2024,4,D4 Agribisnis,3.49
+M373,KIP-K,2024,4,D4 Agribisnis,3.6
+M374,KIP-K,2024,4,D4 Agribisnis,3.52
+M375,KIP-K,2024,4,D4 Bisnis Digital,3.49
+M376,KIP-K,2024,4,D4 Bisnis Digital,3.82
+M377,KIP-K,2024,4,D4 Bisnis Digital,3.78
+M378,KIP-K,2024,4,D4 Bisnis Digital,3.68
+M379,KIP-K,2024,4,D4 Bisnis Digital,3.83
+M380,KIP-K,2024,4,D4 Bisnis Digital,3.97
+M381,KIP-K,2024,4,D4 Bisnis Digital,3.7
+M382,KIP-K,2024,4,D4 Bisnis Digital,3.56
+M383,KIP-K,2024,4,D4 Bisnis Digital,3.83
+M384,KIP-K,2024,4,D4 Bisnis Digital,3.73
+M385,KIP-K,2024,4,D4 Bisnis Digital,3.85
+M386,KIP-K,2024,4,D4 Bisnis Digital,3.61
+M387,KIP-K,2024,4,D4 Bisnis Digital,3.78
+M388,KIP-K,2024,4,D4 Bisnis Digital,3.54
+M389,KIP-K,2024,4,D4 Bisnis Digital,3.81
+M390,KIP-K,2024,4,D4 Bisnis Digital,3.86
+M391,KIP-K,2024,4,D4 Bisnis Digital,3.8
+M392,KIP-K,2024,4,D4 Bisnis Digital,3.86
+M393,KIP-K,2024,4,D4 Bisnis Digital,3.59
+M394,KIP-K,2024,4,D4 Bisnis Digital,3.58
+M395,KIP-K,2024,4,D4 Bisnis Digital,3.91
+M396,KIP-K,2024,4,D4 Bisnis Digital,3.46
+M397,KIP-K,2024,4,D4 Bisnis Digital,3.72
+M398,KIP-K,2024,4,D4 Bisnis Digital,3.79
+M399,KIP-K,2024,4,D4 Destinasi Pariwisata,3.63
+M400,KIP-K,2024,4,D4 Destinasi Pariwisata,3.54
+M401,KIP-K,2024,4,D4 Destinasi Pariwisata,3.58
+M402,KIP-K,2024,4,D4 Destinasi Pariwisata,3.89
+M403,KIP-K,2024,4,D4 Destinasi Pariwisata,3.73
+M404,KIP-K,2024,4,D4 Destinasi Pariwisata,3.72
+M405,KIP-K,2024,4,D4 Destinasi Pariwisata,3.52
+M406,KIP-K,2024,4,D4 Destinasi Pariwisata,3.63
+M407,KIP-K,2024,4,D4 Destinasi Pariwisata,3.76
+M408,KIP-K,2024,4,D4 Destinasi Pariwisata,3.74
+M409,KIP-K,2024,4,D4 Destinasi Pariwisata,3.72
+M410,KIP-K,2024,4,D4 Destinasi Pariwisata,3.92
+M411,KIP-K,2024,4,D4 Destinasi Pariwisata,3.7
+M412,KIP-K,2024,4,D4 Destinasi Pariwisata,3.58
+M413,KIP-K,2024,4,D4 Destinasi Pariwisata,3.72
+M414,KIP-K,2024,4,D4 Destinasi Pariwisata,3.73
+M415,KIP-K,2024,4,D4 Destinasi Pariwisata,3.96
+M416,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.81
+M417,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.68
+M418,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.6
+M419,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.67
+M420,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.8
+M421,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.78
+M422,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.52
+M423,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.37
+M424,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.83
+M425,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.82
+M426,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,4.0
+M427,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.37
+M428,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.82
+M429,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.66
+M430,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.9
+M431,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.78
+M432,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.48
+M433,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.64
+M434,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.8
+M435,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.52
+M436,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.92
+M437,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.74
+M438,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.65
+M439,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.71
+M440,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.9
+M441,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.85
+M442,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.75
+M443,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.93
+M444,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.63
+M445,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.63
+M446,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.76
+M447,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.49
+M448,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.73
+M449,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.99
+M450,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.66
+M451,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.73
+M452,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.74
+M453,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.66
+M454,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.44
+M455,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.69
+M456,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.85
+M457,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.63
+M458,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.71
+M459,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.87
+M460,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.55
+M461,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.81
+M462,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.78
+M463,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.75
+M464,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.64
+M465,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.8
+M466,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.87
+M467,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.95
+M468,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.94
+M469,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.96
+M470,KIP-K,2024,4,D4 Manajemen Bisnis Pariwisata,3.34
+M471,KIP-K,2024,4,D4 Pengelolaan Perhotelan,3.71
+M472,KIP-K,2024,4,D4 Pengelolaan Perhotelan,3.65
+M473,KIP-K,2024,4,D4 Pengelolaan Perhotelan,3.6
+M474,KIP-K,2024,4,D4 Pengelolaan Perhotelan,3.88
+M475,KIP-K,2024,4,D4 Pengembangan Produk Agroindustri,3.89
+M476,KIP-K,2024,4,D4 Pengembangan Produk Agroindustri,3.71
+M477,KIP-K,2024,4,D4 Pengembangan Produk Agroindustri,3.97
+M478,KIP-K,2024,4,D4 Pengembangan Produk Agroindustri,4.0
+M479,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.17
+M480,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,2.97
+M481,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.32
+M482,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.08
+M483,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.04
+M484,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.42
+M485,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,2.98
+M486,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.13
+M487,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.14
+M488,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.27
+M489,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.51
+M490,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,3.28
+M491,KIP-K,2024,4,D4 Teknik Manufaktur Kapal,2.96
+M492,KIP-K,2024,4,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.95
+M493,KIP-K,2024,4,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.6
+M494,KIP-K,2024,4,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.82
+M495,KIP-K,2024,4,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.86
+M496,KIP-K,2024,4,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.82
+M497,KIP-K,2024,4,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.85
+M498,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.53
+M499,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.84
+M500,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.28
+M501,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.34
+M502,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.51
+M503,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.48
+M504,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.18
+M505,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.56
+M506,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.77
+M507,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.3
+M508,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.44
+M509,KIP-K,2024,4,D4 Teknologi Pengolahan Hasil Ternak,3.95
+M510,KIP-K,2024,4,D4 Teknologi Produksi Tanaman Pangan,3.64
+M511,KIP-K,2024,4,D4 Teknologi Produksi Tanaman Pangan,3.93
+M512,KIP-K,2024,4,D4 Teknologi Produksi Tanaman Pangan,3.91
+M513,KIP-K,2024,4,D4 Teknologi Produksi Ternak,3.02
+M514,KIP-K,2024,4,D4 Teknologi Produksi Ternak,3.47
+M515,KIP-K,2024,4,D4 Teknologi Rekayasa Komputer,3.55
+M516,KIP-K,2024,4,D4 Teknologi Rekayasa Komputer,3.81
+M517,KIP-K,2024,4,D4 Teknologi Rekayasa Komputer,3.83
+M518,KIP-K,2024,4,D4 Teknologi Rekayasa Komputer,3.63
+M519,KIP-K,2024,4,D4 Teknologi Rekayasa Komputer,3.85
+M520,KIP-K,2024,4,D4 Teknologi Rekayasa Komputer,3.61
+M521,KIP-K,2024,4,D4 Teknologi Rekayasa Komputer,3.7
+M522,KIP-K,2024,4,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.28
+M523,KIP-K,2024,4,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.38
+M524,KIP-K,2024,4,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.43
+M525,KIP-K,2024,4,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.11
+M526,KIP-K,2024,4,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.15
+M527,KIP-K,2024,4,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.24
+M528,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.27
+M529,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.05
+M530,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.13
+M531,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.26
+M532,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.27
+M533,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.37
+M534,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.39
+M535,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.61
+M536,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,2.98
+M537,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.3
+M538,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.05
+M539,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.39
+M540,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.46
+M541,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,2.99
+M542,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.78
+M543,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.5
+M544,KIP-K,2024,4,D4 Teknologi Rekayasa Manufaktur,3.17
+M545,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.31
+M546,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.31
+M547,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.7
+M548,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.47
+M549,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.74
+M550,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.81
+M551,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.53
+M552,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.79
+M553,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.46
+M554,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.63
+M555,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.45
+M556,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.28
+M557,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.94
+M558,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.77
+M559,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.66
+M560,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.66
+M561,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.37
+M562,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.44
+M563,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.62
+M564,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.48
+M565,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.54
+M566,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.84
+M567,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.53
+M568,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.7
+M569,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.89
+M570,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.58
+M571,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.77
+M572,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.35
+M573,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.61
+M574,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.79
+M575,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.54
+M576,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.56
+M577,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.41
+M578,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.57
+M579,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.84
+M580,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.63
+M581,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.73
+M582,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.64
+M583,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.48
+M584,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.62
+M585,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.79
+M586,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.84
+M587,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.57
+M588,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.56
+M589,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.52
+M590,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.54
+M591,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.53
+M592,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.66
+M593,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.66
+M594,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.61
+M595,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.47
+M596,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.87
+M597,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.53
+M598,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.55
+M599,KIP-K,2024,4,D4 Teknologi Rekayasa Perangkat Lunak,3.56
+M600,KIP-K,2023,6,D3 Teknik Sipil,3.55
+M601,KIP-K,2023,6,D3 Teknik Sipil,3.78
+M602,KIP-K,2023,6,D3 Teknik Sipil,3.47
+M603,KIP-K,2023,6,D3 Teknik Sipil,3.69
+M604,KIP-K,2023,6,D3 Teknik Sipil,3.77
+M605,KIP-K,2023,6,D3 Teknik Sipil,3.78
+M606,KIP-K,2023,6,D3 Teknik Sipil,3.58
+M607,KIP-K,2023,6,D3 Teknik Sipil,3.63
+M608,KIP-K,2023,6,D3 Teknik Sipil,3.52
+M609,KIP-K,2023,6,D3 Teknik Sipil,3.69
+M610,KIP-K,2023,6,D3 Teknik Sipil,3.77
+M611,KIP-K,2023,6,D3 Teknik Sipil,3.66
+M612,KIP-K,2023,6,D3 Teknik Sipil,3.48
+M613,KIP-K,2023,6,D3 Teknik Sipil,3.69
+M614,KIP-K,2023,6,D4 Agribisnis,3.68
+M615,KIP-K,2023,6,D4 Agribisnis,3.56
+M616,KIP-K,2023,6,D4 Agribisnis,3.56
+M617,KIP-K,2023,6,D4 Agribisnis,3.55
+M618,KIP-K,2023,6,D4 Agribisnis,3.82
+M619,KIP-K,2023,6,D4 Agribisnis,3.46
+M620,KIP-K,2023,6,D4 Agribisnis,3.51
+M621,KIP-K,2023,6,D4 Agribisnis,3.82
+M622,KIP-K,2023,6,D4 Agribisnis,3.41
+M623,KIP-K,2023,6,D4 Agribisnis,3.79
+M624,KIP-K,2023,6,D4 Agribisnis,3.46
+M625,KIP-K,2023,6,D4 Agribisnis,3.82
+M626,KIP-K,2023,6,D4 Agribisnis,3.68
+M627,KIP-K,2023,6,D4 Agribisnis,3.74
+M628,KIP-K,2023,6,D4 Agribisnis,3.73
+M629,KIP-K,2023,6,D4 Agribisnis,3.82
+M630,KIP-K,2023,6,D4 Agribisnis,3.75
+M631,KIP-K,2023,6,D4 Agribisnis,3.42
+M632,KIP-K,2023,6,D4 Agribisnis,3.69
+M633,KIP-K,2023,6,D4 Agribisnis,3.78
+M634,KIP-K,2023,6,D4 Agribisnis,3.44
+M635,KIP-K,2023,6,D4 Agribisnis,3.63
+M636,KIP-K,2023,6,D4 Agribisnis,3.76
+M637,KIP-K,2023,6,D4 Agribisnis,3.74
+M638,KIP-K,2023,6,D4 Agribisnis,3.64
+M639,KIP-K,2023,6,D4 Agribisnis,3.81
+M640,KIP-K,2023,6,D4 Agribisnis,3.8
+M641,KIP-K,2023,6,D4 Agribisnis,3.68
+M642,KIP-K,2023,6,D4 Agribisnis,3.62
+M643,KIP-K,2023,6,D4 Agribisnis,3.5
+M644,KIP-K,2023,6,D4 Agribisnis,3.76
+M645,KIP-K,2023,6,D4 Agribisnis,3.55
+M646,KIP-K,2023,6,D4 Agribisnis,3.87
+M647,KIP-K,2023,6,D4 Agribisnis,3.7
+M648,KIP-K,2023,6,D4 Agribisnis,3.67
+M649,KIP-K,2023,6,D4 Agribisnis,3.77
+M650,KIP-K,2023,6,D4 Agribisnis,3.66
+M651,KIP-K,2023,6,D4 Agribisnis,3.64
+M652,KIP-K,2023,6,D4 Agribisnis,3.77
+M653,KIP-K,2023,6,D4 Agribisnis,3.89
+M654,KIP-K,2023,6,D4 Agribisnis,3.89
+M655,KIP-K,2023,6,D4 Bisnis Digital,3.53
+M656,KIP-K,2023,6,D4 Bisnis Digital,3.8
+M657,KIP-K,2023,6,D4 Bisnis Digital,3.71
+M658,KIP-K,2023,6,D4 Bisnis Digital,3.72
+M659,KIP-K,2023,6,D4 Destinasi Pariwisata,3.72
+M660,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.66
+M661,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.78
+M662,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.51
+M663,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.45
+M664,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.82
+M665,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.79
+M666,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.78
+M667,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.85
+M668,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.39
+M669,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.67
+M670,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.72
+M671,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.72
+M672,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.69
+M673,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.87
+M674,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.84
+M675,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.73
+M676,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.85
+M677,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.77
+M678,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.87
+M679,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.89
+M680,KIP-K,2023,6,D4 Manajemen Bisnis Pariwisata,3.8
+M681,KIP-K,2023,6,D4 Teknik Manufaktur Kapal,3.19
+M682,KIP-K,2023,6,D4 Teknik Manufaktur Kapal,3.24
+M683,KIP-K,2023,6,D4 Teknik Manufaktur Kapal,3.16
+M684,KIP-K,2023,6,D4 Teknik Manufaktur Kapal,3.45
+M685,KIP-K,2023,6,D4 Teknik Manufaktur Kapal,3.52
+M686,KIP-K,2023,6,D4 Teknik Manufaktur Kapal,3.2
+M687,KIP-K,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.26
+M688,KIP-K,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.63
+M689,KIP-K,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.97
+M690,KIP-K,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.31
+M691,KIP-K,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.62
+M692,KIP-K,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.45
+M693,KIP-K,2023,6,D4 Teknologi Rekayasa Komputer,3.65
+M694,KIP-K,2023,6,D4 Teknologi Rekayasa Komputer,3.62
+M695,KIP-K,2023,6,D4 Teknologi Rekayasa Kontruksi Jalan Dan Jembatan,3.93
+M696,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.68
+M697,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.1
+M698,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.37
+M699,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.27
+M700,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.51
+M701,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.14
+M702,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.33
+M703,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.24
+M704,KIP-K,2023,6,D4 Teknologi Rekayasa Manufaktur,3.25
+M705,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.75
+M706,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.76
+M707,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.74
+M708,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.29
+M709,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.55
+M710,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.47
+M711,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.59
+M712,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.66
+M713,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.55
+M714,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.64
+M715,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.55
+M716,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.32
+M717,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.53
+M718,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.84
+M719,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.6
+M720,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.58
+M721,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.34
+M722,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.67
+M723,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.48
+M724,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.58
+M725,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.46
+M726,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.79
+M727,KIP-K,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.52
+M728,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,2.89
+M729,ADik,2025,2,D4 Pengembangan Produk Agroindustri,3.32
+M730,ADik,2025,2,D4 Pengembangan Produk Agroindustri,3.14
+M731,ADik,2025,2,D4 Pengembangan Produk Agroindustri,2.88
+M732,ADik,2025,2,D4 Pengembangan Produk Agroindustri,2.96
+M733,ADik,2025,2,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.5
+M734,ADik,2025,2,D4 Teknologi Budi Daya Perikanan/Teknologi Akuakultur,3.26
+M735,ADik,2025,2,D4 Teknologi Pengolahan Hasil Ternak,3.09
+M736,ADik,2025,2,D4 Teknologi Produksi Ternak,3.5
+M737,ADik,2025,2,D4 Destinasi Pariwisata,3.44
+M738,ADik,2025,2,D4 Destinasi Pariwisata,3.66
+M739,ADik,2025,2,D4 Destinasi Pariwisata,3.6
+M740,ADik,2025,2,D4 Destinasi Pariwisata,3.41
+M741,ADik,2025,2,D4 Destinasi Pariwisata,3.58
+M742,ADik,2025,2,D4 Destinasi Pariwisata,3.49
+M743,ADik,2025,2,D4 Destinasi Pariwisata,3.7
+M744,ADik,2025,2,D4 Destinasi Pariwisata,3.86
+M745,ADik,2025,2,D4 Destinasi Pariwisata,3.46
+M746,ADik,2025,2,D4 Destinasi Pariwisata,3.55
+M747,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.56
+M748,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.32
+M749,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.88
+M750,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.59
+M751,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.27
+M752,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.38
+M753,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.33
+M754,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.62
+M755,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.48
+M756,ADik,2025,2,D4 Manajemen Bisnis Pariwisata,3.68
+M757,ADik,2025,2,D4 Teknologi Produksi Tanaman Pangan,3.96
+M758,ADik,2025,2,D4 Agribisnis,3.8
+M759,BB,2023,6,D3 Teknik Sipil,3.54
+M760,BB,2023,6,D3 Teknik Sipil,3.43
+M761,BB,2023,6,D3 Teknik Sipil,3.72
+M762,BB,2023,6,D4 Agribisnis,3.92
+M763,BB,2023,6,D4 Agribisnis,3.37
+M764,BB,2023,6,D4 Agribisnis,3.87
+M765,BB,2023,6,D4 Agribisnis,3.87
+M766,BB,2023,6,D4 Agribisnis,3.65
+M767,BB,2023,6,D4 Agribisnis,3.82
+M768,BB,2023,6,D4 Agribisnis,3.52
+M769,BB,2023,6,D4 Agribisnis,3.83
+M770,BB,2023,6,D4 Agribisnis,3.78
+M771,BB,2023,6,D4 Agribisnis,3.6
+M772,BB,2023,6,D4 Bisnis Digital,3.83
+M773,BB,2023,6,D4 Bisnis Digital,3.53
+M774,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.8
+M775,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.93
+M776,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.68
+M777,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.89
+M778,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.68
+M779,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.71
+M780,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.74
+M781,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.79
+M782,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.84
+M783,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.87
+M784,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.72
+M785,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.59
+M786,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.38
+M787,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.84
+M788,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.72
+M789,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.84
+M790,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.69
+M791,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.75
+M792,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.96
+M793,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.89
+M794,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.8
+M795,BB,2023,6,D4 Manajemen Bisnis Pariwisata,3.67
+M796,BB,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.33
+M797,BB,2023,6,D4 Teknologi Pengolahan Hasil Ternak,3.62
+M798,BB,2023,6,D4 Teknologi Rekayasa Komputer,3.69
+M799,BB,2023,6,D4 Teknologi Rekayasa Komputer,3.7
+M800,BB,2023,6,D4 Teknologi Rekayasa Manufaktur,3.4
+M801,BB,2023,6,D4 Teknologi Rekayasa Manufaktur,3.13
+M802,BB,2023,6,D4 Teknologi Rekayasa Manufaktur,3.11
+M803,BB,2023,6,D4 Teknologi Rekayasa Manufaktur,3.03
+M804,BB,2023,6,D4 Teknologi Rekayasa Manufaktur,3.38
+M805,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.72
+M806,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.49
+M807,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.46
+M808,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.62
+M809,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.92
+M810,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.54
+M811,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.61
+M812,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.5
+M813,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.58
+M814,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.56
+M815,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.61
+M816,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.39
+M817,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.58
+M818,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.72
+M819,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.63
+M820,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.45
+M821,BB,2023,6,D4 Teknologi Rekayasa Perangkat Lunak,3.68
